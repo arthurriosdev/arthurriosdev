@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-### 👨‍💻 About Me
+
 
 I'm Arthur Rios, a Software Developer passionate about technology and software development.
 
