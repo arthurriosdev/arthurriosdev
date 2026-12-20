@@ -11,9 +11,6 @@
 
 ## 👨‍💻 About Me
 
-```javascript
-### 👨‍💻 About Me
-
 I'm Arthur Rios, a Software Developer passionate about technology and software development.
 
 - 💻 **Languages:** C#, JavaScript, Python
@@ -22,8 +19,6 @@ I'm Arthur Rios, a Software Developer passionate about technology and software d
 - 🛠️ **Tools:** Git, GitHub, VS Code
 - 🚀 **Focus:** Software Development
 - 📚 **Mindset:** Always learning and building.
-
-
 ```
 
 - 💻 Passionate about software development and technology.
