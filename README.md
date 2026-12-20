@@ -12,16 +12,18 @@
 ## 👨‍💻 About Me
 
 ```javascript
-const arthur = {
-    name: "Arthur Rios",
-    role: "Software Developer",
-    languages: ["C#", "JavaScript", "Python"],
-    frontEnd: ["HTML5", "CSS3"],
-    database: ["MySQL"],
-    tools: ["Git", "GitHub", "VS Code"],
-    focus: "Software Development",
-    mindset: "Always learning and building"
-};
+### 👨‍💻 About Me
+
+I'm Arthur Rios, a Software Developer passionate about technology and software development.
+
+- 💻 **Languages:** C#, JavaScript, Python
+- 🎨 **Front-end:** HTML5, CSS3
+- 🗄️ **Database:** MySQL
+- 🛠️ **Tools:** Git, GitHub, VS Code
+- 🚀 **Focus:** Software Development
+- 📚 **Mindset:** Always learning and building.
+
+
 ```
 
 - 💻 Passionate about software development and technology.
